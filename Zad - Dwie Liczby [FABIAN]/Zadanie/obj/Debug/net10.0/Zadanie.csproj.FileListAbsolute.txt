@@ -1,0 +1,29 @@
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.AssemblyInfoInputs.cache
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.AssemblyInfo.cs
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.csproj.CoreCompileInputs.cache
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\bin\Debug\net10.0\Zadanie.exe
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\bin\Debug\net10.0\Zadanie.deps.json
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\bin\Debug\net10.0\Zadanie.runtimeconfig.json
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\bin\Debug\net10.0\Zadanie.dll
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\bin\Debug\net10.0\Zadanie.pdb
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.dll
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\refint\Zadanie.dll
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.pdb
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\Zadanie.genruntimeconfig.cache
+C:\Users\egzamin\source\repos\Zadanie\Zadanie\obj\Debug\net10.0\ref\Zadanie.dll
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\bin\Debug\net10.0\Zadanie.exe
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\bin\Debug\net10.0\Zadanie.deps.json
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\bin\Debug\net10.0\Zadanie.runtimeconfig.json
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\bin\Debug\net10.0\Zadanie.dll
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\bin\Debug\net10.0\Zadanie.pdb
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.AssemblyInfoInputs.cache
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.AssemblyInfo.cs
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.csproj.CoreCompileInputs.cache
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.dll
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\refint\Zadanie.dll
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.pdb
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.genruntimeconfig.cache
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\ref\Zadanie.dll
+E:\C# - Szot\Dział 1\Zad - Dwie Liczby [FABIAN]\Zadanie\obj\Debug\net10.0\Zadanie.csproj.Up2Date

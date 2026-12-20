@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# - Szot\\Dzia\u0142 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Figury - Kwadrat Operacje Konsolowe\\Figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Kwadrat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Figury - Kwadrat Operacje Konsolowe\\Kwadrat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Zad - Dwie Liczby [FABIAN]\\Zadanie\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Figury - Kwadrat Operacje Konsolowe\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\dwieliczby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Zad - Dwie Liczby [FABIAN]\\Zadanie\\dwieliczby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Figury - Dziedziczenie\\Figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Figury - Dziedziczenie\\Figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Figury - Dziedziczenie\\Okrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Figury - Dziedziczenie\\Okrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\Liczba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Zad - Dwie Liczby [FABIAN]\\Zadanie\\Liczba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Program.cs",
+              "RelativeDocumentMoniker": "Figury - Kwadrat Operacje Konsolowe\\Program.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Program.cs",
+              "RelativeToolTip": "Figury - Kwadrat Operacje Konsolowe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T19:49:34.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kwadrat.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Kwadrat.cs",
+              "RelativeDocumentMoniker": "Figury - Kwadrat Operacje Konsolowe\\Kwadrat.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Kwadrat.cs",
+              "RelativeToolTip": "Figury - Kwadrat Operacje Konsolowe\\Kwadrat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T19:49:32.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Figura.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Figura.cs",
+              "RelativeDocumentMoniker": "Figury - Kwadrat Operacje Konsolowe\\Figura.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Kwadrat Operacje Konsolowe\\Figura.cs",
+              "RelativeToolTip": "Figury - Kwadrat Operacje Konsolowe\\Figura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T19:49:31.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Okrag.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Dziedziczenie\\Okrag.cs",
+              "RelativeDocumentMoniker": "Figury - Dziedziczenie\\Okrag.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Dziedziczenie\\Okrag.cs",
+              "RelativeToolTip": "Figury - Dziedziczenie\\Okrag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T19:47:32.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Figura.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Dziedziczenie\\Figura.cs",
+              "RelativeDocumentMoniker": "Figury - Dziedziczenie\\Figura.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Figury - Dziedziczenie\\Figura.cs",
+              "RelativeToolTip": "Figury - Dziedziczenie\\Figura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T19:46:20.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\Program.cs",
+              "RelativeDocumentMoniker": "Zad - Dwie Liczby [FABIAN]\\Zadanie\\Program.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\Program.cs",
+              "RelativeToolTip": "Zad - Dwie Liczby [FABIAN]\\Zadanie\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:51:08.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Liczba.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\Liczba.cs",
+              "RelativeDocumentMoniker": "Zad - Dwie Liczby [FABIAN]\\Zadanie\\Liczba.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\Liczba.cs",
+              "RelativeToolTip": "Zad - Dwie Liczby [FABIAN]\\Zadanie\\Liczba.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:51:08.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dwieliczby.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\dwieliczby.cs",
+              "RelativeDocumentMoniker": "Zad - Dwie Liczby [FABIAN]\\Zadanie\\dwieliczby.cs",
+              "ToolTip": "E:\\C# - Szot\\Dzia\u0142 1\\Zad - Dwie Liczby [FABIAN]\\Zadanie\\dwieliczby.cs",
+              "RelativeToolTip": "Zad - Dwie Liczby [FABIAN]\\Zadanie\\dwieliczby.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:49:44.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

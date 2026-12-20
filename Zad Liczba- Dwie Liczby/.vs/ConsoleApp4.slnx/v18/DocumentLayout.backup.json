@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# - Szot\\ConsoleApp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{539C9239-54A0-6FE0-FF1E-F8A4023404F9}|ConsoleApp4\\ConsoleApp4.csproj|e:\\c# - szot\\consoleapp4\\consoleapp4\\dwie_liczby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539C9239-54A0-6FE0-FF1E-F8A4023404F9}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\dwie_liczby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539C9239-54A0-6FE0-FF1E-F8A4023404F9}|ConsoleApp4\\ConsoleApp4.csproj|e:\\c# - szot\\consoleapp4\\consoleapp4\\liczba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539C9239-54A0-6FE0-FF1E-F8A4023404F9}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\liczba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539C9239-54A0-6FE0-FF1E-F8A4023404F9}|ConsoleApp4\\ConsoleApp4.csproj|e:\\c# - szot\\consoleapp4\\consoleapp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539C9239-54A0-6FE0-FF1E-F8A4023404F9}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "liczba.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\ConsoleApp4\\ConsoleApp4\\liczba.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\liczba.cs",
+              "ToolTip": "E:\\C# - Szot\\ConsoleApp4\\ConsoleApp4\\liczba.cs",
+              "RelativeToolTip": "ConsoleApp4\\liczba.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T20:44:12.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dwie_liczby.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\ConsoleApp4\\ConsoleApp4\\dwie_liczby.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\dwie_liczby.cs",
+              "ToolTip": "E:\\C# - Szot\\ConsoleApp4\\ConsoleApp4\\dwie_liczby.cs",
+              "RelativeToolTip": "ConsoleApp4\\dwie_liczby.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T20:43:50.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\ConsoleApp4\\ConsoleApp4\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Program.cs",
+              "ToolTip": "E:\\C# - Szot\\ConsoleApp4\\ConsoleApp4\\Program.cs",
+              "RelativeToolTip": "ConsoleApp4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T20:43:05.131Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

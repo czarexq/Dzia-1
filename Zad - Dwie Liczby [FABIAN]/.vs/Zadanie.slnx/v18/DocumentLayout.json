@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# - Szot\\Zadanie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98A3E56A-E9F9-0108-15F1-ED37ABEB31A7}|Zadanie\\Zadanie.csproj|e:\\c# - szot\\zadanie\\zadanie\\liczba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A3E56A-E9F9-0108-15F1-ED37ABEB31A7}|Zadanie\\Zadanie.csproj|solutionrelative:zadanie\\liczba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A3E56A-E9F9-0108-15F1-ED37ABEB31A7}|Zadanie\\Zadanie.csproj|e:\\c# - szot\\zadanie\\zadanie\\dwieliczby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A3E56A-E9F9-0108-15F1-ED37ABEB31A7}|Zadanie\\Zadanie.csproj|solutionrelative:zadanie\\dwieliczby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A3E56A-E9F9-0108-15F1-ED37ABEB31A7}|Zadanie\\Zadanie.csproj|e:\\c# - szot\\zadanie\\zadanie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A3E56A-E9F9-0108-15F1-ED37ABEB31A7}|Zadanie\\Zadanie.csproj|solutionrelative:zadanie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Liczba.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Zadanie\\Zadanie\\Liczba.cs",
+              "RelativeDocumentMoniker": "Zadanie\\Liczba.cs",
+              "ToolTip": "E:\\C# - Szot\\Zadanie\\Zadanie\\Liczba.cs",
+              "RelativeToolTip": "Zadanie\\Liczba.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T08:56:55.873Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dwieliczby.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Zadanie\\Zadanie\\dwieliczby.cs",
+              "RelativeDocumentMoniker": "Zadanie\\dwieliczby.cs",
+              "ToolTip": "E:\\C# - Szot\\Zadanie\\Zadanie\\dwieliczby.cs",
+              "RelativeToolTip": "Zadanie\\dwieliczby.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T09:03:33.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# - Szot\\Zadanie\\Zadanie\\Program.cs",
+              "RelativeDocumentMoniker": "Zadanie\\Program.cs",
+              "ToolTip": "E:\\C# - Szot\\Zadanie\\Zadanie\\Program.cs",
+              "RelativeToolTip": "Zadanie\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T08:50:31.336Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
